@@ -1,1 +1,1 @@
-Nouvelle fonctionnalité ajoutée dans feature1.
+Ligne modifiée par A.
